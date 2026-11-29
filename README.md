@@ -14,7 +14,6 @@
         <li><b>Focus:</b> Distributed backend architecture &amp; high-reliability Java/Spring services</li>
         <li><b>Core Stack:</b> Java SE / JVM, Spring Boot, Spring Security, Spring Data JPA, Redis, MySQL</li>
         <li><b>Building:</b> <a href="https://github.com/ezManish/spring-boot-rate-limiting-framework">spring-boot-rate-limiting-framework</a> &amp; <a href="https://github.com/ezManish/Traject">Traject</a></li>
-        <li><b>Philosophy:</b> <i>"Simplicity is the soul of efficiency."</i></li>
       </ul>
       <p>
         <a href="https://linkedin.com/in/manish-kumar-16a2b932a">
@@ -32,14 +31,14 @@
       </p>
     </td>
     <td width="32%" align="center" valign="middle">
-      <img src="assets/me.png" alt="Manish Kumar" width="220" />
+      <img src="assets/me.png" alt="Manish Kumar" width="150" />
       <br/>
       <sub><code>@ezManish · Backend Engineer</code></sub>
     </td>
   </tr>
 </table>
 
-<br/>
+---
 
 ### Featured Projects
 
@@ -52,7 +51,7 @@
   </a>
 </div>
 
-<br/>
+---
 
 ### Tech Stack
 
@@ -62,22 +61,49 @@
 | **Backend & Databases** | <img src="https://skillicons.dev/icons?i=spring,mysql,postgres,redis&theme=dark" alt="Spring Boot, MySQL, PostgreSQL, Redis" height="38" /> |
 | **DevOps, Tools & Design** | <img src="https://skillicons.dev/icons?i=docker,linux,git,github,postman,ai&theme=dark" alt="Docker, Linux, Git, GitHub, Postman, Adobe Illustrator" height="38" /> |
 
-<br/>
+---
 
-### GitHub Telemetry
+### Badges & Certifications
 
 <table width="100%">
   <tr>
-    <td width="55%" align="center" valign="middle">
-      <img src="https://github-readme-stats.shion.dev/api?username=ezManish&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=f97316&text_color=c9d1d9" alt="GitHub Stats" height="175" />
+    <td width="20%" align="center" valign="middle">
+      <img src="assets/gssoc-badge-top_50.png" alt="GSSoC Top 50" width="110" />
+      <br/>
+      <sub><b>GSSoC Top 50</b></sub>
     </td>
-    <td width="45%" align="center" valign="middle">
-      <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ezManish&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" height="175" />
+    <td width="20%" align="center" valign="middle">
+      <img src="assets/gssoc-badge-legend.png" alt="GSSoC Legend" width="110" />
+      <br/>
+      <sub><b>GSSoC Legend</b></sub>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <img src="assets/badge.png" alt="Google Solution Challenge" width="110" />
+      <br/>
+      <sub><b>Solution Challenge</b></sub>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <img src="assets/red-hat-training-getting-started-with-linux-fundame.1.png" alt="Red Hat Linux Fundamentals" width="110" />
+      <br/>
+      <sub><b>Red Hat Linux</b></sub>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <img src="assets/networking-basics.png" alt="Networking Basics" width="110" />
+      <br/>
+      <sub><b>Networking Basics</b></sub>
     </td>
   </tr>
 </table>
 
-<br/>
+---
+
+### GitHub Telemetry
+
+<div align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=ezManish&show_icons=true&theme=github_dark&bg_color=151b23&border_color=262c36&border_radius=12&title_color=58a6ff&icon_color=f97316&text_color=c9d1d9" alt="GitHub Stats" height="160" />&nbsp;&nbsp;<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ezManish&layout=compact&theme=github_dark&bg_color=151b23&border_color=262c36&border_radius=12&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" height="160" />
+</div>
+
+---
 
 ### Recent Activity
 
@@ -88,14 +114,14 @@
       <span style="color: #ce9178;">"2026-11-30 - feat: add initial project files and game documentation assets"</span>,
       <span style="color: #ce9178;">"2026-11-29 - Merge branch 'main' of https://github.com/ezManish/ezManish"</span>,
       <span style="color: #ce9178;">"2026-11-29 - new start"</span>,
-      <span style="color: #ce9178;">"2026-11-29 - chore: update system activity logs [skip ci]"</span>,
-      <span style="color: #ce9178;">"2026-11-28 - chore: update system activity logs [skip ci]"</span>
+      <span style="color: #ce9178;">"2026-07-14 - merge: resolve conflict in README.md and update activity regex"</span>,
+      <span style="color: #ce9178;">"2026-07-14 - fix: resolve stats loading and resize user profile photo card"</span>
 <!-- END_SECTION:activity -->
   ]
 }
 </pre>
 
-<br/>
+---
 
 ### Contribution Grid
 
@@ -107,12 +133,10 @@
   </picture>
 </div>
 
-<br/>
+---
 
 <div align="center">
-  <sub>
-    <i>"Simplicity is the soul of efficiency."</i> &nbsp;·&nbsp;
-    <a href="docs/play-game.md">Play Tic-Tac-Toe</a> &nbsp;·&nbsp;
-    <img src="https://komarev.com/ghpvc/?username=ezManish&color=0d1117&style=flat-square&label=VIEWS" alt="Profile Views" />
-  </sub>
+  <a href="docs/play-game.md">
+    <img src="https://img.shields.io/badge/Play_Tic--Tac--Toe-Interactive_README_Game-f97316?style=for-the-badge" alt="Play Tic-Tac-Toe" />
+  </a>
 </div>
