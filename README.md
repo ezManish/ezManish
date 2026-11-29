@@ -4,39 +4,30 @@
 
 <br/>
 
-<table>
-  <tr>
-    <td width="68%" valign="top">
-      <p>
-        <b>Backend Systems Engineer</b> based in India, focused on building reliable, clean, and scalable server-side architectures.
-      </p>
-      <ul>
-        <li><b>Focus:</b> Distributed backend architecture &amp; high-reliability Java/Spring services</li>
-        <li><b>Core Stack:</b> Java SE / JVM, Spring Boot, Spring Security, Spring Data JPA, Redis, MySQL</li>
-        <li><b>Building:</b> <a href="https://github.com/ezManish/spring-boot-rate-limiting-framework">spring-boot-rate-limiting-framework</a> &amp; <a href="https://github.com/ezManish/Traject">Traject</a></li>
-      </ul>
-      <p>
-        <a href="https://linkedin.com/in/manish-kumar-16a2b932a">
-          <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-        </a>
-        <a href="mailto:manishkumarmgs019@gmail.com">
-          <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-        </a>
-        <a href="https://stackoverflow.com/users/32613580">
-          <img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" />
-        </a>
-        <a href="https://github.com/ezManish">
-          <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-        </a>
-      </p>
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <img src="assets/me.png" alt="Manish Kumar" width="150" />
-      <br/>
-      <sub><code>@ezManish · Backend Engineer</code></sub>
-    </td>
-  </tr>
-</table>
+<img src="assets/me.png" alt="Manish Kumar" width="145" align="right" />
+
+**Backend Systems Engineer** based in India, focused on building reliable, clean, and scalable server-side architectures.
+
+- **Focus:** Distributed backend architecture & high-reliability Java/Spring services
+- **Core Stack:** Java SE / JVM, Spring Boot, Spring Security, Spring Data JPA, Redis, MySQL
+- **Building:** [spring-boot-rate-limiting-framework](https://github.com/ezManish/spring-boot-rate-limiting-framework) & [Traject](https://github.com/ezManish/Traject)
+
+<p>
+  <a href="https://linkedin.com/in/manish-kumar-16a2b932a">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:manishkumarmgs019@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://stackoverflow.com/users/32613580">
+    <img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" />
+  </a>
+  <a href="https://github.com/ezManish">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+<br clear="right" />
 
 ---
 
@@ -55,45 +46,19 @@
 
 ### Tech Stack
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=java,cpp,c,python,html,css,js&theme=dark" alt="Java, C++, C, Python, HTML, CSS, JavaScript" height="38" /> |
-| **Backend & Databases** | <img src="https://skillicons.dev/icons?i=spring,mysql,postgres,redis&theme=dark" alt="Spring Boot, MySQL, PostgreSQL, Redis" height="38" /> |
-| **DevOps, Tools & Design** | <img src="https://skillicons.dev/icons?i=docker,linux,git,github,postman,ai&theme=dark" alt="Docker, Linux, Git, GitHub, Postman, Adobe Illustrator" height="38" /> |
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,cpp,c,python,html,css,js,spring,mysql&theme=dark&perline=9" alt="Java, C++, C, Python, HTML, CSS, JavaScript, Spring Boot, MySQL" height="40" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,linux,git,github,postman,ai&theme=dark&perline=8" alt="PostgreSQL, Redis, Docker, Linux, Git, GitHub, Postman, Adobe Illustrator" height="40" />
+</div>
 
 ---
 
 ### Badges & Certifications
 
-<table width="100%">
-  <tr>
-    <td width="20%" align="center" valign="middle">
-      <img src="assets/gssoc-badge-top_50.png" alt="GSSoC Top 50" width="110" />
-      <br/>
-      <sub><b>GSSoC Top 50</b></sub>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <img src="assets/gssoc-badge-legend.png" alt="GSSoC Legend" width="110" />
-      <br/>
-      <sub><b>GSSoC Legend</b></sub>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <img src="assets/badge.png" alt="Google Solution Challenge" width="110" />
-      <br/>
-      <sub><b>Solution Challenge</b></sub>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <img src="assets/red-hat-training-getting-started-with-linux-fundame.1.png" alt="Red Hat Linux Fundamentals" width="110" />
-      <br/>
-      <sub><b>Red Hat Linux</b></sub>
-    </td>
-    <td width="20%" align="center" valign="middle">
-      <img src="assets/networking-basics.png" alt="Networking Basics" width="110" />
-      <br/>
-      <sub><b>Networking Basics</b></sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="assets/gssoc-badge-top_50.png" alt="GSSoC Top 50" width="110" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/gssoc-badge-legend.png" alt="GSSoC Legend" width="110" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/badge.png" alt="Google Solution Challenge" width="110" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/red-hat-training-getting-started-with-linux-fundame.1.png" alt="Red Hat Linux Fundamentals" width="110" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/networking-basics.png" alt="Networking Basics" width="110" />
+</div>
 
 ---
 
