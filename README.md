@@ -85,11 +85,11 @@
 {
   "recent_commits": [
 <!-- START_SECTION:activity -->
+      <span style="color: #ce9178;">"2026-11-30 - feat: add initial project files and game documentation assets"</span>,
       <span style="color: #ce9178;">"2026-11-29 - Merge branch 'main' of https://github.com/ezManish/ezManish"</span>,
       <span style="color: #ce9178;">"2026-11-29 - new start"</span>,
       <span style="color: #ce9178;">"2026-11-29 - chore: update system activity logs [skip ci]"</span>,
-      <span style="color: #ce9178;">"2026-11-28 - chore: update system activity logs [skip ci]"</span>,
-      <span style="color: #ce9178;">"2026-11-27 - chore: update system activity logs [skip ci]"</span>
+      <span style="color: #ce9178;">"2026-11-28 - chore: update system activity logs [skip ci]"</span>
 <!-- END_SECTION:activity -->
   ]
 }
