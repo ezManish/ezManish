@@ -4,8 +4,6 @@
 
 <br/>
 
-<img src="assets/me.png" alt="Manish Kumar" width="145" align="right" />
-
 **Backend Systems Engineer** based in India, focused on building reliable, clean, and scalable server-side architectures.
 
 - **Focus:** Distributed backend architecture & high-reliability Java/Spring services
@@ -26,8 +24,6 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
-
-<br clear="right" />
 
 ---
 
