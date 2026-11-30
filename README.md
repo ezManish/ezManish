@@ -72,11 +72,11 @@
 {
   "recent_commits": [
 <!-- START_SECTION:activity -->
+      <span style="color: #ce9178;">"2026-11-30 - style: remove me.png from README"</span>,
+      <span style="color: #ce9178;">"2026-11-30 - style: remove layout tables to eliminate extra borders in README"</span>,
       <span style="color: #ce9178;">"2026-11-30 - feat: redesign profile README, update badges, and modernize workflows"</span>,
       <span style="color: #ce9178;">"2026-11-30 - feat: add initial project files and game documentation assets"</span>,
-      <span style="color: #ce9178;">"2026-11-29 - Merge branch 'main' of https://github.com/ezManish/ezManish"</span>,
-      <span style="color: #ce9178;">"2026-11-29 - new start"</span>,
-      <span style="color: #ce9178;">"2026-07-14 - merge: resolve conflict in README.md and update activity regex"</span>
+      <span style="color: #ce9178;">"2026-11-29 - Merge branch 'main' of https://github.com/ezManish/ezManish"</span>
 <!-- END_SECTION:activity -->
   ]
 }
