@@ -72,11 +72,9 @@
 {
   "recent_commits": [
 <!-- START_SECTION:activity -->
-      <span style="color: #ce9178;">"2026-11-30 - style: remove me.png from README"</span>,
-      <span style="color: #ce9178;">"2026-11-30 - style: remove layout tables to eliminate extra borders in README"</span>,
-      <span style="color: #ce9178;">"2026-11-30 - feat: redesign profile README, update badges, and modernize workflows"</span>,
-      <span style="color: #ce9178;">"2026-11-30 - feat: add initial project files and game documentation assets"</span>,
-      <span style="color: #ce9178;">"2026-11-29 - Merge branch 'main' of https://github.com/ezManish/ezManish"</span>
+      <span style="color: #ce9178;">"2026-12-25 - [spring-projects/spring-boot] PR opened: "</span>,
+      <span style="color: #ce9178;">"2026-12-25 - [spring-boot-trafficControl] PR closed: "</span>,
+      <span style="color: #ce9178;">"2026-12-25 - [spring-boot-trafficControl] PR opened: "</span>
 <!-- END_SECTION:activity -->
   ]
 }
